@@ -418,12 +418,19 @@ O aplicativo deve ser construído com IA como protagonista da experiência. O us
 
 ## Perguntas durante processo de criação do Lovable
 <img width="793" height="321" alt="image" src="https://github.com/user-attachments/assets/ba2dc1e5-6108-43ee-8d4f-cd744fc2e028" />
+
 <img width="771" height="348" alt="image" src="https://github.com/user-attachments/assets/f6b8924e-da67-4341-8ce4-f1c9c4a49326" />
 
 ## Resultado Lovable - App
+### Modo Escuro
 <img width="843" height="920" alt="image" src="https://github.com/user-attachments/assets/2cfb7267-2e63-4f80-b732-44c0d9073e3f" />
+
+### Modo Claro
 <img width="817" height="917" alt="image" src="https://github.com/user-attachments/assets/cd69d4a3-2a65-4723-9f6c-ba32d1a12b72" />
+
+### Glossário
 <img width="813" height="915" alt="image" src="https://github.com/user-attachments/assets/5724f0e4-bc83-4ba4-b362-b05a2beb5c2b" />
+
 <img width="609" height="620" alt="image" src="https://github.com/user-attachments/assets/b62686f0-45dd-4b51-a8a7-5c3135e0f579" />
 
 
