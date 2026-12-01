@@ -5,8 +5,8 @@
 **Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
 
 
-
-## PRD (Product Requirements Document) Refinado pelo Copilot Microsoft utilizado no Lovable:
+<details>
+<summary>## PRD (Product Requirements Document) Refinado pelo Copilot Microsoft utilizado no Lovable:</summary>
 ```
 Crie um aplicativo moderno de Organização de Finanças Pessoais com Inteligência Artificial Conversacional chamado "Agente Financeiro".
 
@@ -415,7 +415,7 @@ DIFERENCIAL PRINCIPAL
 
 O aplicativo deve ser construído com IA como protagonista da experiência. O usuário deve conseguir controlar praticamente toda sua vida financeira através de uma conversa natural, recebendo orientação personalizada, educação financeira contínua e acompanhamento inteligente de metas e hábitos financeiros.
 ```
-
+</details>
 ## Perguntas durante processo de criação do Lovable
 <img width="793" height="321" alt="image" src="https://github.com/user-attachments/assets/ba2dc1e5-6108-43ee-8d4f-cd744fc2e028" />
 
