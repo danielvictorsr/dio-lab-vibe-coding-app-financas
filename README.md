@@ -6,8 +6,8 @@
 
 
 <details>
-## PRD (Product Requirements Document) Refinado pelo Copilot Microsoft utilizado no Lovable:
-<summary>  PRD  </summary>
+
+<summary>PRD (Product Requirements Document) Refinado pelo Copilot Microsoft utilizado no Lovable:</summary>
 
 ```
 Crie um aplicativo moderno de Organização de Finanças Pessoais com Inteligência Artificial Conversacional chamado "Agente Financeiro".
@@ -420,10 +420,14 @@ O aplicativo deve ser construído com IA como protagonista da experiência. O us
 
 </details>
 
+</details>
+
 ## Perguntas durante processo de criação do Lovable
 <img width="793" height="321" alt="image" src="https://github.com/user-attachments/assets/ba2dc1e5-6108-43ee-8d4f-cd744fc2e028" />
 
 <img width="771" height="348" alt="image" src="https://github.com/user-attachments/assets/f6b8924e-da67-4341-8ce4-f1c9c4a49326" />
+
+</details>
 
 ## Resultado Lovable - App
 ### Modo Escuro
