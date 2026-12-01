@@ -422,17 +422,17 @@ O aplicativo deve ser construído com IA como protagonista da experiência. O us
 
 
 <details>
-<br>
+  
 <summary><strong> Perguntas durante processo de criação do Lovable</strong></summary>
 <br>
 <img width="793" height="321" alt="image" src="https://github.com/user-attachments/assets/ba2dc1e5-6108-43ee-8d4f-cd744fc2e028" />
 <br>
 <img width="771" height="348" alt="image" src="https://github.com/user-attachments/assets/f6b8924e-da67-4341-8ce4-f1c9c4a49326" />
+
 </details>
 
 
 <details>
-<br>
 <summary><strong> Resultado Lovable - App</strong></summary>
 <br>
 <strong>Modo Escuro</strong>
@@ -445,7 +445,7 @@ O aplicativo deve ser construído com IA como protagonista da experiência. O us
 </details>
 
 <details>
-<br>
+
 <summary><strong> Glossário</strong></summary>
 <br>  
 <img width="813" height="915" alt="image" src="https://github.com/user-attachments/assets/5724f0e4-bc83-4ba4-b362-b05a2beb5c2b" />
@@ -454,7 +454,7 @@ O aplicativo deve ser construído com IA como protagonista da experiência. O us
 </details>
 
 <details>
-<br>
+
 <summary><strong> Observações</strong></summary>
 <br>
 O Copilot ampliou bem o PRD (Product Requirements Document) e o Lovable possuí uma limitação gratuita de crédito muito enxuta.
