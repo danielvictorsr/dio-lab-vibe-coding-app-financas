@@ -1,89 +1,433 @@
-# 💸 App de Organização de Finanças Pessoais com Vibe Coding
+# App de Organização de Finanças Pessoais com Vibe Coding
 
-Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
-
-## ✨ O que é Vibe Coding
+## O que é Vibe Coding
 
 **Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
 
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
 
-## 🎯 Desafio
 
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
+## PRD (Product Requirements Document) Refinado pelo Copilot Microsoft utilizado no Lovable:
+```
+Crie um aplicativo moderno de Organização de Finanças Pessoais com Inteligência Artificial Conversacional chamado "Agente Financeiro".
 
-Precisamos de uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
+VISÃO DO PRODUTO
 
-> [!IMPORTANT]
-> Você **não precisa construir o código**! O foco está em **usar a IA como sua parceira criativa**, transformando boas ideias e prompts em conceitos funcionais que simulam um produto real.
+O aplicativo deve permitir que o usuário controle toda sua vida financeira através de conversas naturais, sem depender de formulários complexos, planilhas ou processos manuais.
 
-## 🪄 Etapas do Desafio
+A Inteligência Artificial deve atuar como um consultor financeiro pessoal, entendendo mensagens em linguagem natural e transformando-as automaticamente em registros financeiros, metas, análises e recomendações.
 
-### 1. Saber o que Pedir é a Chave! Otimize seus Prompts!
+O foco do produto é simplicidade, educação financeira, experiência amigável e geração de hábitos financeiros saudáveis.
 
-Antes de pedir para a IA "criar um app", é importante definir com clareza o que você quer construir e por quê. Para isso, você vai criar um **PRD (Product Requirements Document)** simplificado, uma especificação que serve como _briefing_ para a IA entender sua ideia.
+PÚBLICO-ALVO
 
-Um bom PRD deve descrever o problema, quem será beneficiado, as principais funcionalidades e o que você espera que a IA entregue. Use o modelo abaixo como ponto de partida e adapte conforme o seu estilo:
+Pessoas entre 18 e 50 anos que desejam organizar suas finanças de forma simples.
 
-```txt
-# Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais que funcione por meio de conversas com o usuário.  
-A ideia é facilitar o controle financeiro de forma simples e natural, sem formulários manuais ou planilhas complexas.
+Perfis principais:
+- Iniciantes em educação financeira.
+- Pessoas que nunca utilizaram aplicativos financeiros.
+- Pessoas com dificuldade para controlar gastos.
+- Trabalhadores CLT.
+- Autônomos.
+- Motoristas de aplicativo.
+- Universitários.
+- Pequenos empreendedores.
 
-# Problema
-Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personalização.  
-Quero resolver isso com uma experiência de conversa e recomendações automáticas de economia.
+OBJETIVOS DO PRODUTO
 
-# Público-Alvo
-Pessoas que querem começar a organizar suas finanças de forma prática e sem complicação, principalmente iniciantes.
+Permitir que o usuário:
+- Registre gastos e receitas apenas conversando.
+- Entenda para onde seu dinheiro está indo.
+- Crie metas financeiras facilmente.
+- Receba recomendações para economizar.
+- Acompanhe sua evolução financeira.
+- Aprenda educação financeira dentro da própria plataforma.
 
-# Funcionalidades-Chave
-1. Registrar gastos via chat em linguagem natural.  
-2. Classificar automaticamente as transações.  
-3. Definir e acompanhar metas financeiras.  
-4. Receber dicas de economia do “Agente Financeiro”.  
-5. Visualizar relatórios simples e personalizados.
+FUNCIONALIDADES PRINCIPAIS
 
-# Entregável da IA
-Gerar um plano de MVP com as principais telas, recursos necessários e um esboço de validação inicial.  
-Usar tom educativo e linguagem acessível, em português.
+1. CHAT FINANCEIRO INTELIGENTE
+
+A tela principal deve ser um chat semelhante ao WhatsApp, ChatGPT ou Copilot.
+
+Exemplos de mensagens do usuário:
+
+"Gastei R$ 35 com almoço."
+
+"Recebi R$ 3.000 de salário."
+
+"Paguei R$ 120 de internet."
+
+"Quero juntar dinheiro para comprar um notebook."
+
+A IA deve interpretar automaticamente:
+- Valor.
+- Tipo da transação.
+- Categoria.
+- Data.
+- Objetivo citado.
+- Contexto da conversa.
+
+Após identificar a informação, a IA deve confirmar a operação ao usuário.
+
+2. REGISTRO AUTOMÁTICO DE TRANSAÇÕES
+
+A IA deve criar automaticamente:
+
+Receitas:
+- Salário.
+- Freelance.
+- Investimentos.
+- Rendas extras.
+
+Despesas:
+- Alimentação.
+- Transporte.
+- Moradia.
+- Saúde.
+- Educação.
+- Lazer.
+- Assinaturas.
+- Compras.
+- Outros.
+
+Cada transação deve conter:
+- ID.
+- Título.
+- Categoria.
+- Valor.
+- Data.
+- Observação.
+- Tipo (receita/despesa).
+
+3. CLASSIFICAÇÃO INTELIGENTE
+
+A IA deve identificar automaticamente a categoria da transação.
+
+Exemplos:
+
+"Gastei R$ 50 no Uber"
+Categoria: Transporte
+
+"Comprei remédios por R$ 70"
+Categoria: Saúde
+
+"Assinei a Netflix"
+Categoria: Assinaturas
+
+Permitir correção manual pelo usuário.
+
+A IA deve aprender com as correções futuras.
+
+4. DASHBOARD FINANCEIRO
+
+Criar um painel moderno com gráficos e indicadores.
+
+Indicadores:
+
+- Saldo atual.
+- Total de receitas.
+- Total de despesas.
+- Economia acumulada.
+- Taxa de economia.
+- Quantidade de transações.
+- Categoria com maior gasto.
+- Evolução financeira mensal.
+
+Adicionar:
+
+- Gráfico de pizza por categoria.
+- Gráfico de barras mensal.
+- Tendência financeira.
+- Resumo automático gerado pela IA.
+
+5. PAINEL DE SAÚDE FINANCEIRA
+
+Criar um score financeiro de 0 a 100.
+
+Critérios:
+
+- Controle de gastos.
+- Frequência de registro.
+- Percentual poupado.
+- Cumprimento de metas.
+- Nível de endividamento.
+
+Exibir:
+
+Verde = situação saudável.
+
+Amarelo = atenção.
+
+Vermelho = situação crítica.
+
+Exibir recomendações automáticas para melhorar a pontuação.
+
+6. METAS FINANCEIRAS
+
+Permitir criação manual e automática.
+
+Exemplo:
+
+Usuário:
+"Quero comprar um notebook de R$ 5.000 em 10 meses."
+
+A IA deve criar automaticamente:
+
+- Nome da meta.
+- Valor total.
+- Prazo.
+- Valor mensal necessário.
+- Data prevista de conclusão.
+
+Cada meta deve possuir:
+
+- Nome.
+- Descrição.
+- Valor desejado.
+- Valor acumulado.
+- Percentual atingido.
+- Prazo.
+- Status.
+
+7. PROGRESSO VISUAL DAS METAS
+
+Exibir:
+
+- Barra de progresso individual.
+- Barra de progresso geral.
+- Percentual concluído.
+- Valor faltante.
+- Tempo restante.
+
+Exemplo:
+
+Meta Notebook
+80% concluída
+
+Meta Reserva de Emergência
+45% concluída
+
+Progresso Geral
+62% concluído
+
+O progresso deve atualizar automaticamente conforme novas receitas ou aportes forem registrados.
+
+8. AGENTE FINANCEIRO IA
+
+A IA deve atuar como consultor financeiro pessoal.
+
+Analisar constantemente os dados financeiros.
+
+Gerar alertas como:
+
+"Você gastou 22% mais em alimentação este mês."
+
+"Existe oportunidade de economizar R$ 180 reduzindo gastos recorrentes."
+
+"Sua meta de reserva de emergência está atrasada."
+
+"Seu padrão de gastos indica aumento de despesas nos finais de semana."
+
+Criar uma seção chamada "Insights da IA".
+
+9. RELATÓRIOS INTELIGENTES
+
+Permitir visualização:
+
+- Diário.
+- Semanal.
+- Mensal.
+- Trimestral.
+- Anual.
+
+Relatórios por:
+
+- Categoria.
+- Tipo.
+- Meta.
+- Período.
+
+Gerar resumos automáticos com IA.
+
+10. CENTRAL DE EDUCAÇÃO FINANCEIRA
+
+Criar menu específico chamado:
+
+"Aprender"
+
+Dentro deste menu criar:
+
+Glossário Financeiro
+
+Termos:
+- CDI
+- SELIC
+- IPCA
+- Reserva de Emergência
+- Tesouro Direto
+- Ações
+- Fundos Imobiliários
+- Juros Compostos
+- Inflação
+- Liquidez
+- Diversificação
+
+Cada termo deve conter:
+- Conceito.
+- Explicação simplificada.
+- Exemplo prático.
+- Links externos para aprofundamento.
+
+11. E-LEARNING
+
+Criar uma trilha de aprendizagem.
+
+Módulo 1
+Introdução à Educação Financeira
+
+Módulo 2
+Controle de Gastos
+
+Módulo 3
+Planejamento Financeiro
+
+Módulo 4
+Reserva de Emergência
+
+Módulo 5
+Investimentos para Iniciantes
+
+Módulo 6
+Liberdade Financeira
+
+Cada módulo deve possuir:
+- Conteúdo.
+- Objetivos.
+- Quiz.
+- Progresso.
+- Certificado interno.
+
+12. BIBLIOTECA DE CONHECIMENTO
+
+Toda vez que o usuário fizer perguntas sobre finanças, salvar automaticamente:
+
+- Pergunta.
+- Resposta fornecida pela IA.
+- Data.
+- Categoria.
+
+Criar uma área chamada:
+
+"Meu Conhecimento"
+
+Permitir:
+- Pesquisa.
+- Favoritos.
+- Histórico.
+- Categorias.
+
+13. LINKS DE APROFUNDAMENTO
+
+Sempre que a IA explicar um conceito financeiro, mostrar:
+
+- Artigos recomendados.
+- Vídeos.
+- Cursos.
+- Leituras relacionadas.
+
+TELAS DO SISTEMA
+
+1. Onboarding
+2. Chat Principal
+3. Dashboard
+4. Transações
+5. Metas
+6. Saúde Financeira
+7. Relatórios
+8. Aprender
+9. Biblioteca de Conhecimento
+10. Perfil
+
+MENU DE NAVEGAÇÃO
+
+- Início
+- Chat
+- Dashboard
+- Transações
+- Metas
+- Saúde Financeira
+- Relatórios
+- Aprender
+- Meu Conhecimento
+- Perfil
+
+REQUISITOS DE UX
+
+- Interface extremamente simples.
+- Design moderno.
+- Mobile First.
+- Responsiva para desktop.
+- Modo claro e modo escuro.
+- Linguagem amigável e educativa.
+- Experiência semelhante aos aplicativos modernos de IA.
+
+REQUISITOS TÉCNICOS
+
+Frontend:
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Shadcn UI
+
+Backend:
+- Node.js
+- API REST
+
+Banco:
+- PostgreSQL
+
+Autenticação:
+- Login por Google.
+- Login por e-mail.
+
+IA:
+- Integração com OpenAI ou Azure OpenAI.
+
+REQUISITOS NÃO FUNCIONAIS
+
+- Tempo de resposta inferior a 3 segundos.
+- Dados seguros.
+- Compatível com LGPD.
+- Criptografia de informações sensíveis.
+- Sistema preparado para múltiplos usuários.
+
+MÉTRICAS DE SUCESSO
+
+- Quantidade de transações registradas.
+- Metas criadas.
+- Metas concluídas.
+- Frequência de uso.
+- Precisão da categorização.
+- Consumo dos conteúdos educacionais.
+- Evolução do score financeiro.
+
+DIFERENCIAL PRINCIPAL
+
+O aplicativo deve ser construído com IA como protagonista da experiência. O usuário deve conseguir controlar praticamente toda sua vida financeira através de uma conversa natural, recebendo orientação personalizada, educação financeira contínua e acompanhamento inteligente de metas e hábitos financeiros.
 ```
 
-Depois de preencher o modelo, use o Copilot Web para revisar e melhorar o seu prompt antes de ir ao Lovable. A ideia é lapidar o texto até que ele fique claro, direto e reflita exatamente a sua intenção.
+## Perguntas durante processo de criação do Lovable
+<img width="793" height="321" alt="image" src="https://github.com/user-attachments/assets/ba2dc1e5-6108-43ee-8d4f-cd744fc2e028" />
+<img width="771" height="348" alt="image" src="https://github.com/user-attachments/assets/f6b8924e-da67-4341-8ce4-f1c9c4a49326" />
 
-> [!TIP]
-> Pense no PRD/Prompt como “o briefing que a IA precisa para entender sua vibe”. Portanto, quanto mais claro e intencional for o texto, mais próximas do ideal serão as respostas da IA.
+## Resultado Lovable - App
+<img width="843" height="920" alt="image" src="https://github.com/user-attachments/assets/2cfb7267-2e63-4f80-b732-44c0d9073e3f" />
+<img width="817" height="917" alt="image" src="https://github.com/user-attachments/assets/cd69d4a3-2a65-4723-9f6c-ba32d1a12b72" />
+<img width="813" height="915" alt="image" src="https://github.com/user-attachments/assets/5724f0e4-bc83-4ba4-b362-b05a2beb5c2b" />
+<img width="609" height="620" alt="image" src="https://github.com/user-attachments/assets/b62686f0-45dd-4b51-a8a7-5c3135e0f579" />
 
-### 2. Explorando o Lovable na Prática
 
-Com seu PRD pronto e revisado, é hora de colocar a IA em ação. Abra o Lovable, cole seu prompt completo e peça o plano inicial do MVP do seu aplicativo. Como o plano gratuito limita você a 5 interações por dia, seja estratégico:
-- Faça perguntas diretas e construtivas, como “crie o fluxo de telas com base nas funcionalidades listadas” ou “gere uma versão resumida do plano de MVP”;
-- Priorize clareza nas instruções para aproveitar ao máximo cada resposta;
-
-Durante essa etapa, você pode orientar a IA para três entregas principais:
-1. Agente Financeiro: defina o comportamento e o tom de voz de um consultor financeiro pessoal, alinhado ao público e objetivo do app.
-2. Fluxo de Telas: peça à IA para gerar o fluxo conceitual de telas com base nas funcionalidades descritas no PRD, simulando a interação por conversa.
-3. Plano de MVP: solicite um resumo das 5 funcionalidades principais, dos recursos necessários e um plano de validação inicial (como medir se o app cumpre seu propósito).
-
-> [!TIP]
-> Se preferir, você pode fazer tudo com o **Copilot**. O importante é exercitar a habilidade de transformar intenções em instruções claras e testar os limites da IA como parceira criativa.
-
-### 3. Entregando o Desafio na DIO
-
-Finalize seu projeto criando um **repositório no GitHub** (pode ser um **fork** deste).  
-No README do seu repositório, inclua:
-
-- Seu **prompt final** (PRD);  
-- Prints ou pequenos vídeos das interações com a IA;  
-- Um resumo do que o seu **App de Finanças Pessoais** faz;  
-- Uma breve **reflexão sobre o processo**:
-  - O que funcionou bem?  
-  - O que não funcionou como o esperado?  
-  - O que aprendeu sobre conversar com IAs?
-
-> [!TIP]
-> Publique seu repositório e compartilhe o link na plataforma da DIO! Sua entrega é a prova de que você domina o raciocínio de Vibe Coding, mesmo sem escrever uma única linha de código.
-
-## 💬 Conclusão
-
-Vibe Coding é sobre clareza, curiosidade e criatividade, não sobre perfeição técnica. O verdadeiro objetivo aqui é aprender a pensar junto com a IA, transformando ideias em conceitos reais e enxergando a tecnologia como uma extensão do seu raciocínio criativo. Cada interação é um experimento, quanto mais clara for sua intenção, mais surpreendente será o resultado.
+## Observações
+O Copilot ampliou bem o PRD (Product Requirements Document) e o Lovable possuí uma limitação gratuita de crédito muito enxuta.
+Quanto mais detalhado o contexto melhor, mas tem de se atentar com os limites de créditos disponíveis ao utilizar as IAs.
+<img width="778" height="308" alt="image" src="https://github.com/user-attachments/assets/f21e072e-2568-42b2-975d-b931a3c973d1" />
