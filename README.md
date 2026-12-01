@@ -6,9 +6,8 @@
 
 
 <details>
-<summary>  
 ## PRD (Product Requirements Document) Refinado pelo Copilot Microsoft utilizado no Lovable:
-</summary>
+<summary>  PRD  </summary>
 
 ```
 Crie um aplicativo moderno de Organização de Finanças Pessoais com Inteligência Artificial Conversacional chamado "Agente Financeiro".
