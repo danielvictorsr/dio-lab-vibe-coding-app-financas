@@ -7,7 +7,7 @@
 
 <details>
 
-<summary>PRD (Product Requirements Document) Refinado pelo Copilot Microsoft utilizado no Lovable:</summary>
+<summary> <strong>PRD (Product Requirements Document)</strong> Refinado pelo Copilot Microsoft utilizado no Lovable:</summary>
 
 ```
 Crie um aplicativo moderno de Organização de Finanças Pessoais com Inteligência Artificial Conversacional chamado "Agente Financeiro".
@@ -420,27 +420,35 @@ O aplicativo deve ser construído com IA como protagonista da experiência. O us
 
 </details>
 
-</details>
+<details>
 
-## Perguntas durante processo de criação do Lovable
+<summary><strong> Perguntas durante processo de criação do Lovable</strong>
 <img width="793" height="321" alt="image" src="https://github.com/user-attachments/assets/ba2dc1e5-6108-43ee-8d4f-cd744fc2e028" />
 
 <img width="771" height="348" alt="image" src="https://github.com/user-attachments/assets/f6b8924e-da67-4341-8ce4-f1c9c4a49326" />
 
 </details>
 
-## Resultado Lovable - App
-### Modo Escuro
+
+<details>
+<summary><strong> Resultado Lovable - App</strong></summary>
+  
+<strong>Modo Escuro</strong>
+
 <img width="843" height="920" alt="image" src="https://github.com/user-attachments/assets/2cfb7267-2e63-4f80-b732-44c0d9073e3f" />
 
-### Modo Claro
-<img width="817" height="917" alt="image" src="https://github.com/user-attachments/assets/cd69d4a3-2a65-4723-9f6c-ba32d1a12b72" />
+<strong> Modo Claro</strong>
 
-### Glossário
+<img width="817" height="917" alt="image" src="https://github.com/user-attachments/assets/cd69d4a3-2a65-4723-9f6c-ba32d1a12b72" />
+</details>
+
+<details>
+<summary><strong> Glossário</strong></summary>
+  
 <img width="813" height="915" alt="image" src="https://github.com/user-attachments/assets/5724f0e4-bc83-4ba4-b362-b05a2beb5c2b" />
 
 <img width="609" height="620" alt="image" src="https://github.com/user-attachments/assets/b62686f0-45dd-4b51-a8a7-5c3135e0f579" />
-
+</details>
 
 ## Observações
 O Copilot ampliou bem o PRD (Product Requirements Document) e o Lovable possuí uma limitação gratuita de crédito muito enxuta.
